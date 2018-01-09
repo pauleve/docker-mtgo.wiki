@@ -36,7 +36,7 @@ Open a Terminal.
 You need [Homebrew](https://brew.sh/) to install XQuartz, socat, and the GNU version of getopt:
 ```
 brew cask install xquartz 
-brew install socat gnu-getopt 
+brew install socat gnu-getopt wget
 ```
 Then *restart* your session.
 
