@@ -1,10 +1,11 @@
 We provide here documentation to run the docker image shipping a ready-to-play MTGO on Linux and macOS.
 
-A necessary prerequisite is to install docker: https://www.docker.com/community-edition#/download
+A necessary prerequisite is to install docker: https://www.docker.com/community-edition#/download.
+You do _not_ need wine.
 
-Note that you should be able to run MTGO without docker by installing and following the instructions 
-at https://appdb.winehq.org/objectManager.php?sClass=version&iId=32007#notes
-This may be particularly relevant on macOS to avoid the overhead due to the virtualization required by docker (docker does not use virtualisation on Linux).
+Note that you should be able to run MTGO without docker by installing [wine](https://www.winehq.org/) and following the instructions 
+at https://appdb.winehq.org/objectManager.php?sClass=version&iId=32007#notes.
+This may be particularly relevant on macOS to avoid the overhead due to the virtualization used by docker (docker does not use virtualisation on Linux).
 
 
 ## First run
