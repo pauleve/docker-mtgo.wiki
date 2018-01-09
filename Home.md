@@ -37,7 +37,7 @@ You need [Homebrew](https://brew.sh/) to install XQuartz, socat, and the GNU ver
 brew cask install xquartz 
 brew install socat gnu-getopt 
 ```
-Then *restart* your session and follow the standard usage.
+Then *restart* your session.
 
 To run the docker image, install the `run-mtgo` script:
 ```
