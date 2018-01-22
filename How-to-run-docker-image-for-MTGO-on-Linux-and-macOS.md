@@ -75,7 +75,7 @@ Simply run the `run-mtgo` script without any option:
 
 From time to time, you may want to update the docker image to ensure you have the latest release (https://github.com/pauleve/docker-mtgo/releases)
 ```
-docker pull panard/mtgo
+./run-mtgo --update
 ```
 as well as updating the `run-mtgo` script:
 ```
