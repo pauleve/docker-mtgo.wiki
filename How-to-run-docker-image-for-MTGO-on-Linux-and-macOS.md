@@ -36,13 +36,13 @@ Open a Terminal.
 You need [Homebrew](https://brew.sh/) to install XQuartz, socat, and the GNU version of getopt:
 ```
 brew cask install xquartz 
-brew install socat gnu-getopt wget
+brew install socat gnu-getopt
 ```
 Then **restart your session** (or reboot).
 
 To run the docker image, install the `run-mtgo` script:
 ```
-wget -O run-mtgo https://raw.githubusercontent.com/pauleve/docker-mtgo/master/run-mtgo
+curl -o run-mtgo https://raw.githubusercontent.com/pauleve/docker-mtgo/master/run-mtgo
 chmod +x run-mtgo
 ```
 
@@ -79,6 +79,7 @@ From time to time, you may want to update the docker image to ensure you have th
 ```
 as well as updating the `run-mtgo` script:
 ```
-wget -O run-mtgo https://raw.githubusercontent.com/pauleve/docker-mtgo/master/run-mtgo
+curl -o run-mtgo https://raw.githubusercontent.com/pauleve/docker-mtgo/master/run-mtgo
+# or wget -O run-mtgo https://raw.githubusercontent.com/pauleve/docker-mtgo/master/run-mtgo
 chmod +x run-mtgo
 ```
