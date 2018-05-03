@@ -2,7 +2,9 @@ On macOS, depending on your configuration, the Docker image may not work properl
 
 Instead of using Docker and virtualization, you can try to install Wine directly to execute MTGO. The following instructions are inspired both by https://appdb.winehq.org/objectManager.php?sClass=version&iId=32007 and https://it.toolbox.com/blogs/jeffhoogland/howto-install-mtgo-on-ubuntu-linux-010718
 
-0. Using [Homebrew](https://brew.sh/), execute the following commands:
+# First installation
+
+0. In a Terminal, using [Homebrew](https://brew.sh/), execute the following command:
 ```
 brew install cabextract
 ```
@@ -24,6 +26,14 @@ Follow the instructions, note that the installation of .Net can take some time.
 
 5. Execute the following commands:
 ```
-curl -O http://mtgoclientdepot.onlinegaming.wizards.com/setup.exe
-wine setup.exe
+curl -o mtgo.exe http://mtgoclientdepot.onlinegaming.wizards.com/setup.exe
+wine mtgo.exe
+```
+
+# MTGO execution
+
+1. Launch "Wine Devel" application
+2. In the opened Terminal, execute
+```
+wine mtgo.exe
 ```
