@@ -30,7 +30,7 @@ curl -o mtgo.exe http://mtgoclientdepot.onlinegaming.wizards.com/setup.exe
 wine mtgo.exe
 ```
 
-♯# MTGO execution
+## MTGO execution
 
 1. Launch "Wine Devel" application
 2. In the opened Terminal, execute
