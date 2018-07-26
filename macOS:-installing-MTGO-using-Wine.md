@@ -8,7 +8,8 @@ Instead of using Docker and virtualization, you can try installing Wine directly
 ```
 brew install cabextract
 ```
-1. Download and execute installer for "Wine Development" at https://dl.winehq.org/wine-builds/macosx/download.html.
+1. Download and execute installer for "Wine Development" at https://dl.winehq.org/wine-builds/macosx/download.html
+(note: if you have a multimonitor setup, use "Wine Staging" instead).
 2. Launch "Wine Devel" application, it will open a Terminal
 3. Execute 
 ```
