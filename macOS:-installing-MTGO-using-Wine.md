@@ -20,7 +20,7 @@ you will be prompted for installing Mono and Gecko, choose Install in both cases
 ```
 curl -O https://raw.githubusercontent.com/Winetricks/winetricks/master/src/winetricks
 chmod +x winetricks
-./winetricks corefonts dotnet462 ddr=gdi win7 gdiplus gdiplus=native
+./winetricks corefonts dotnet46 ddr=gdi win7 gdiplus gdiplus=native
 ```
 Follow the instructions, note that the installation of .Net can take some time.
 
@@ -32,7 +32,7 @@ wine mtgo.exe
 
 ## MTGO execution
 
-1. Launch "Wine Devel" application
+1. Launch "Wine Staging" application
 2. In the opened Terminal, execute
 ```
 wine mtgo.exe
