@@ -7,7 +7,7 @@ Disadvantage: no sound, and can be buggy on macOS (e.g., https://github.com/paul
 See https://github.com/pauleve/docker-mtgo/blob/master/README.md for instructions
 
 ### Using Wine
-Advantage: better performance and less bugs on macOS
+Advantage: better performance and less bugs on macOS<br>
 Disadvantage: can be tricky and break over time
 
 Follow instructions at
