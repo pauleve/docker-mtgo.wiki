@@ -21,14 +21,20 @@ you will be prompted for installing Mono and Gecko, choose Install in both cases
 curl -O https://raw.githubusercontent.com/Winetricks/winetricks/master/src/winetricks
 chmod +x winetricks
 ./winetricks corefonts dotnet46 ddr=gdi win7 gdiplus gdiplus=native
-curl -fOL https://raw.githubusercontent.com/pauleve/docker-mtgo/master/extra/mtgo-no-startupsound.sh 
-bash mtgo-no-startupsound.sh
+
 ```
 Follow the instructions, note that the installation of .Net can take some time.
 
 5. Execute the following commands:
 ```
 curl -o mtgo.exe http://mtgoclientdepot.onlinegaming.wizards.com/setup.exe
+wine mtgo.exe
+```
+
+6. If nothing shows up after MTGO installation, do the following:
+```
+curl -fOL https://raw.githubusercontent.com/pauleve/docker-mtgo/master/extra/mtgo-no-startupsound.sh 
+bash mtgo-no-startupsound.sh
 wine mtgo.exe
 ```
 
