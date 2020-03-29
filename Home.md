@@ -29,9 +29,7 @@ bash mtgo-no-startupsound.sh
 
 * MTGO crashes with the backtrace mentioning `PullPin_Disconnect+0x34() in quartz `
 
-Until the bug is fixed (https://bugs.winehq.org/show_bug.cgi?id=48852), try the following:
+Until the bug is fixed (https://bugs.winehq.org/show_bug.cgi?id=48852), disable sound with
 ```
-curl -fOL https://github.com/pauleve/docker-mtgo/raw/master/extra/PAUSE.wav
-curl -fOL https://github.com/pauleve/docker-mtgo/raw/master/extra/mtgo-replace-sounds.sh
-bash mtgo-replace-sounds.sh PAUSE.wav
+winetricks wmp=disabled
 ```
