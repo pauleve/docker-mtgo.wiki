@@ -8,7 +8,7 @@ Instead of using Docker and virtualization, you can try installing Wine directly
 ```
 brew install cabextract
 ```
-1. Download and execute installer for "Wine Staging 5.5" at https://dl.winehq.org/wine-builds/macosx/pool/winehq-staging-5.5.pkg.
+1. Download and execute installer for "Wine Staging 4.0" at https://dl.winehq.org/wine-builds/macosx/pool/winehq-staging-4.0.pkg.
 2. Launch "Wine Staging" application, it will open a Terminal
 3. Execute 
 ```
@@ -21,6 +21,8 @@ you will be prompted for installing Mono and Gecko, choose Install in both cases
 curl -O https://raw.githubusercontent.com/Winetricks/winetricks/master/src/winetricks
 chmod +x winetricks
 ./winetricks corefonts dotnet46 ddr=gdi win7 gdiplus gdiplus=native
+curl -fOL https://raw.githubusercontent.com/pauleve/docker-mtgo/master/extra/mtgo-no-startupsound.sh 
+bash mtgo-no-startupsound.sh
 ```
 Follow the instructions, note that the installation of .Net can take some time.
 
