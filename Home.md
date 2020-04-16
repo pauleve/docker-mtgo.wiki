@@ -20,7 +20,7 @@ Follow instructions at
 ```
 005f:err:combase:RoGetActivationFactory Failed to find library for L"Windows.Foundation.Diagnostics.AsyncCausalityTracer"
 ```
-Solution: either use wine-staging 5.5, or execute the following lines:
+Solution: either use wine 5.6, or execute the following lines:
 ```
 curl -fOL https://raw.githubusercontent.com/pauleve/docker-mtgo/master/extra/mtgo-no-startupsound.sh
 bash mtgo-no-startupsound.sh
