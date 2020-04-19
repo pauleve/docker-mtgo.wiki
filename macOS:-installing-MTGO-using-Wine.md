@@ -20,10 +20,9 @@ you will be prompted for installing Mono and Gecko, choose Install in both cases
 ```
 curl -O https://raw.githubusercontent.com/Winetricks/winetricks/master/src/winetricks
 chmod +x winetricks
-./winetricks corefonts dotnet46 ddr=gdi win7 gdiplus gdiplus=native
-
+./winetricks -q corefonts dotnet46 ddr=gdi win7 gdiplus gdiplus=native
 ```
-Follow the instructions, note that the installation of .Net can take some time.
+Follow the instructions, note that the installation of .Net can take a while.
 
 5. Execute the following commands:
 ```
