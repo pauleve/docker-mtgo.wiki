@@ -12,7 +12,7 @@ Disadvantage: can be tricky and break over time
 
 Follow instructions at
 * https://github.com/pauleve/docker-mtgo/wiki/macOS:-installing-MTGO-using-Wine for macOS
-*  https://appdb.winehq.org/objectManager.php?sClass=version&iId=32007 and https://it.toolbox.com/blogs/jeffhoogland/howto-install-mtgo-on-ubuntu-linux-010718 for Linux
+* https://appdb.winehq.org/objectManager.php?sClass=version&iId=32007 and https://it.toolbox.com/blogs/jeffhoogland/howto-install-mtgo-on-ubuntu-linux-010718 for Linux
 
 ## Troubleshooting
 
@@ -20,7 +20,7 @@ Follow instructions at
 ```
 005f:err:combase:RoGetActivationFactory Failed to find library for L"Windows.Foundation.Diagnostics.AsyncCausalityTracer"
 ```
-Solution: either use wine 5.6, or execute the following lines:
+Solution: either use wine 5.6 or later, or execute the following lines:
 ```
 curl -fOL https://raw.githubusercontent.com/pauleve/docker-mtgo/master/extra/mtgo-no-startupsound.sh
 bash mtgo-no-startupsound.sh
