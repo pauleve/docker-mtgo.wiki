@@ -8,7 +8,7 @@ Instead of using Docker and virtualization, you can try installing Wine directly
 ```
 brew install cabextract
 ```
-1. Download and execute installer for "Wine Development 5.8" at https://dl.winehq.org/wine-builds/macosx/pool/winehq-devel-5.8.pkg.
+1. Download and execute installer for "Wine Development 5.7" at https://dl.winehq.org/wine-builds/macosx/pool/winehq-devel-5.7.pkg.
 2. Launch "Wine Development" application, it will open a Terminal
 3. Execute 
 ```
@@ -30,16 +30,9 @@ curl -o mtgo.exe http://mtgoclientdepot.onlinegaming.wizards.com/setup.exe
 wine mtgo.exe
 ```
 
-6. If nothing shows up after MTGO installation, do the following:
+6. If you experience crashes, try disabling sound using
 ```
-curl -fOL https://raw.githubusercontent.com/pauleve/docker-mtgo/master/extra/mtgo-no-startupsound.sh 
-bash mtgo-no-startupsound.sh
-wine mtgo.exe
-```
-
-7. If you experience crashes, try disabling sound using
-```
-winetricks sound=disabled wmp=disabled
+winetricks wmp=disabled
 ```
 
 See https://github.com/pauleve/docker-mtgo/wiki#troubleshooting for troubleshooting.
