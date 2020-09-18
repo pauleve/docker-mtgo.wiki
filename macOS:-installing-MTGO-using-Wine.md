@@ -39,7 +39,7 @@ See https://github.com/pauleve/docker-mtgo/wiki#troubleshooting for troubleshoot
 
 ## MTGO execution
 
-1. Launch "Wine Staging" application
+1. Launch "Wine Development" application
 2. In the opened Terminal, execute
 ```
 wine mtgo.exe
