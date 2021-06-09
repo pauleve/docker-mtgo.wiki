@@ -4,19 +4,20 @@ Instead of using Docker and virtualization, you can try installing Wine directly
 
 ## First installation
 
-0. In a Terminal, using [Homebrew](https://brew.sh/), execute the following command:
+1. In a Terminal, using [Homebrew](https://brew.sh/), execute the following command:
 ```
 brew install cabextract
+brew install --cask xquartz
+brew tap homebrew/cask-versions
+brew install --cask --no-quarantine wine-devel   # you may try wine-staging instead
 ```
-1. Download and execute installer for "Wine Development 5.7" at https://dl.winehq.org/wine-builds/macosx/pool/winehq-devel-5.7.pkg.
-2. Launch "Wine Development" application, it will open a Terminal
-3. Execute 
+2. Execute 
 ```
 wine wineboot
 ```
 you will be prompted for installing Mono and Gecko, choose Install in both cases.
 
-4. Execute the following commands:
+3. Execute the following commands:
 ```
 curl -O https://raw.githubusercontent.com/Winetricks/winetricks/master/src/winetricks
 chmod +x winetricks
@@ -24,13 +25,13 @@ chmod +x winetricks
 ```
 Follow the instructions, note that the installation of .Net can take a while.
 
-5. Execute the following commands:
+4. Execute the following commands:
 ```
 curl -o mtgo.exe http://mtgoclientdepot.onlinegaming.wizards.com/setup.exe
 wine mtgo.exe
 ```
 
-6. If you experience crashes, try disabling sound using
+5. If you experience crashes, try disabling sound using
 ```
 winetricks wmp=disabled
 ```
@@ -39,7 +40,7 @@ See https://github.com/pauleve/docker-mtgo/wiki#troubleshooting for troubleshoot
 
 ## MTGO execution
 
-1. Launch "Wine Development" application
+1. Launch "Terminal" application
 2. In the opened Terminal, execute
 ```
 wine mtgo.exe
