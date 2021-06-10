@@ -13,6 +13,7 @@ brew install --cask --no-quarantine wine-devel   # you may try wine-staging inst
 ```
 2. Execute 
 ```
+export WINEARCH=win32
 wine wineboot
 ```
 you will be prompted for installing Mono and Gecko, choose Install in both cases.
@@ -43,5 +44,6 @@ See https://github.com/pauleve/docker-mtgo/wiki#troubleshooting for troubleshoot
 1. Launch "Terminal" application
 2. In the opened Terminal, execute
 ```
+export WINEARCH=win32
 wine mtgo.exe
 ```
