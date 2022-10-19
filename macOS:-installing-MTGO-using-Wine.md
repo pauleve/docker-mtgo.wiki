@@ -28,7 +28,7 @@ Follow the instructions, note that the installation of .Net can take a while.
 
 4. Execute the following commands:
 ```
-curl -o mtgo.exe http://mtgoclientdepot.onlinegaming.wizards.com/setup.exe
+curl -o mtgo.exe https://mtgo.patch.daybreakgames.com/patch/mtg/live/client/setup.exe?v=5
 wine mtgo.exe
 ```
 
