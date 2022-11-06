@@ -2,7 +2,7 @@ On macOS, depending on your configuration, the Docker image for MTGO (Magic Onli
 
 Instead of using Docker and virtualization, you can try installing Wine directly in order to execute MTGO. The following instructions are inspired both by https://appdb.winehq.org/objectManager.php?sClass=version&iId=32007 and https://it.toolbox.com/blogs/jeffhoogland/howto-install-mtgo-on-ubuntu-linux-010718
 
-:warning: :warning: :warning: **At least Wine 7.20 is required** (not available yet)
+:warning: :warning: :warning: **At least Wine 7.20 is required** 
 
 
 ## First installation
